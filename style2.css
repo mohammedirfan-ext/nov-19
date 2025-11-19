@@ -1,0 +1,10 @@
+div {
+    columns: 3 200px;
+    column-rule: 1px solid black;
+    text-align: justify;
+    column-gap: 20px;
+}
+img {
+    float: left;
+    margin-right: 10px;
+}

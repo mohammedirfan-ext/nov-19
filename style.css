@@ -1,0 +1,22 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+a {
+    display: inline-block;
+    margin-inline: 40px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: x-large;
+    color: blue;
+    text-decoration: none;
+}
+div {
+    background-color: rgb(57, 177, 111);
+
+}
+a:hover {
+    color: black;
+    text-decoration: underline;
+}
